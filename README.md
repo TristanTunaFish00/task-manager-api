@@ -1,4 +1,4 @@
-# Task Mangager API
+# Task Manager API
 
 ASP.NET Core Web API for managing tasks, using Entity Framework Core and a SQL database.
 
